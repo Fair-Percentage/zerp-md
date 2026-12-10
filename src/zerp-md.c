@@ -1,5 +1,3 @@
-/* Second version to be written to a cart */
-
 #include <genesis.h>
 #include <timer.h>
 #include <string.h>
@@ -252,6 +250,7 @@ void make_field(void){
 		int check[8][2];
 		x = points[i][0] + 1;
 		y = points[i][1];
+		if (x == WIDTH) continue;
 		check[0][0] = x + 1;  check[0][1] = y + 1;
 		check[1][0] = x - 1;  check[1][1] = y - 1;
 		check[2][0] = x - 1;  check[2][1] = y + 1;
